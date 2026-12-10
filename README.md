@@ -6,6 +6,10 @@
 
 # Arbor
 
+> [!IMPORTANT]
+> **Arbor has been replaced by [Sheprd](https://sheprd.org).**
+> Sheprd is an open-source desktop app for running a team of coding agents across your laptop, SSH machines, containers and cloud sandboxes. New users should start there.
+
 [![CI](https://github.com/penso/arbor/actions/workflows/ci.yml/badge.svg)](https://github.com/penso/arbor/actions/workflows/ci.yml)
 [![Rust Nightly](https://img.shields.io/badge/rust-nightly--2025--11--30-orange?logo=rust)](https://rust-lang.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
