@@ -1,3 +1,18 @@
+<h1 align="center">⚠️ Arbor has been replaced by <a href="https://sheprd.org">Sheprd</a></h1>
+
+<p align="center">
+  Sheprd is an open-source desktop app for running a team of coding agents<br />
+  across your laptop, SSH machines, containers and cloud sandboxes.
+</p>
+
+<p align="center">
+  <a href="https://sheprd.org">
+    <img src="https://img.shields.io/badge/Get_Sheprd-sheprd.org-8250df?style=for-the-badge" alt="Get Sheprd at sheprd.org" height="44" />
+  </a>
+</p>
+
+---
+
 <p align="center">
   <a href="assets/screenshot.png">
     <img src="assets/screenshot.png" alt="Arbor UI screenshot" width="1100" />
@@ -5,10 +20,6 @@
 </p>
 
 # Arbor
-
-> [!IMPORTANT]
-> **Arbor has been replaced by [Sheprd](https://sheprd.org).**
-> Sheprd is an open-source desktop app for running a team of coding agents across your laptop, SSH machines, containers and cloud sandboxes. New users should start there.
 
 [![CI](https://github.com/penso/arbor/actions/workflows/ci.yml/badge.svg)](https://github.com/penso/arbor/actions/workflows/ci.yml)
 [![Rust Nightly](https://img.shields.io/badge/rust-nightly--2025--11--30-orange?logo=rust)](https://rust-lang.org)
